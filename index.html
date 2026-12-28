@@ -300,39 +300,6 @@
 
     /* ── CREATIVE ── */
     #creative { padding-top: 100px; }
-    .creative-placeholder {
-      background: var(--accent-light);
-      border: 2px dashed var(--rule);
-      border-radius: 4px;
-      padding: 4rem 2rem;
-      text-align: center;
-    }
-    .creative-placeholder p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    .creative-placeholder p strong {
-      color: var(--ink);
-      font-family: 'Instrument Serif', serif;
-      font-size: 1.2rem;
-      display: block;
-      margin-bottom: 0.4rem;
-    }
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-    .gallery-item {
-      aspect-ratio: 1;
-      background: var(--accent-light);
-      border-radius: 2px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 0.8rem;
-      color: var(--muted);
-      border: 1px dashed var(--rule);
-    }
 
     /* ── ART GALLERY ── */
     .art-group {
@@ -385,18 +352,6 @@
       .art-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
-    /* ── DILLY DALLY ── */
-    #dillydally { padding-top: 100px; }
-    .dilly-intro {
-      font-family: 'Instrument Serif', serif;
-      font-size: 1.4rem;
-      font-style: italic;
-      color: var(--muted);
-      margin-bottom: 2rem;
-      line-height: 1.5;
-      max-width: 600px;
-    }
-
     /* ── CONTACT ── */
     #contact {
       padding-top: 100px;
@@ -435,7 +390,6 @@
       .about-photo { max-height: 320px; }
       .cv-grid { grid-template-columns: 1fr; }
       .cv-year { border-top: none; padding-top: 1rem; padding-bottom: 0; }
-      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -454,7 +408,6 @@
     <li><a href="#publications">Publications</a></li>
     <li><a href="#technical">Skills</a></li>
     <li><a href="#creative">Creative</a></li>
-    <li><a href="#dillydally">Dilly Dally</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -621,14 +574,6 @@
 <section id="creative">
   <div class="section-label">Creative Projects</div>
 
-  <!-- Oil Paintings placeholder -->
-  <div class="art-group">
-    <h2 class="art-group-title">Oil Paintings</h2>
-    <div class="creative-placeholder">
-      <p><strong>Coming soon ✦</strong> Upload your oil painting photos and I'll build this gallery out.</p>
-    </div>
-  </div>
-
   <!-- Poster Designs -->
   <div class="art-group">
     <h2 class="art-group-title">Poster Designs</h2>
@@ -697,29 +642,9 @@
         <img src="https://static.wixstatic.com/media/1f8e2f_69664f89956c417187f3c2053686ab77~mv2.jpeg/v1/fill/w_600,h_750,al_c,q_85,enc_avif/ARTS.jpeg" alt="Arts T-shirt" loading="lazy" />
         <div class="art-caption">Arts</div>
       </div>
- 
-  </div>
-
-  <!-- Travel in Colours placeholder -->
-  <div class="art-group">
-    <h2 class="art-group-title">Travel in Colours</h2>
-    <div class="creative-placeholder">
-      <p><strong>Coming soon ✦</strong> Upload your travel photos and I'll build this gallery out.</p>
     </div>
   </div>
 
-</section>
-
-<!-- DILLY DALLY -->
-<section id="dillydally">
-  <div class="section-label">Dilly Dally</div>
-  <p class="dilly-intro">The stuff that doesn't fit anywhere else — and is usually the best part.</p>
-  <div class="creative-placeholder">
-    <p>
-      <strong>What goes here is up to you ✦</strong>
-      Hiking photos? Good sticks found in the Peak District? Bouldering victories? Random thoughts? Tell me and I'll design it.
-    </p>
-  </div>
 </section>
 
 <!-- CONTACT -->
